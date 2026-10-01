@@ -35,8 +35,6 @@ I'm a Computer Science student at DePaul University passionate about building AI
 ## Experience
 **AI Engineering Intern** - PwC · Summer 2026
 
-**AI Studio Fellow** - Break Through Tech @ Cornell University · June 2026 - Present
-
 **Commercial Technology & Innovation Intern** - PwC · Summer 2025
 
 ---
