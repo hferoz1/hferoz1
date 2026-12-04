@@ -107,11 +107,6 @@ An investment calculator that models long-term financial growth using interactiv
 
 ---
 
-## GitHub Stats
-![Hafsa's GitHub Activity](https://ghchart.rshah.org/hferoz1)
-
----
-
 ![Visitor Count](https://komarev.com/ghpvc/?username=hferoz1&label=You+are+visitor+number&color=1a7a32&style=flat-square)
 
 ⭐ Feel free to reach out, and thank you for stopping by!
